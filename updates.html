@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Legal Updates | Legal Insights</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#01e0fe",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2123",
+                        "legal-navy": "#101818",
+                        "legal-gray": "#5e878d",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(1, 224, 254, 0.5)',
+                        'glow-hover': '0 0 25px rgba(1, 224, 254, 0.8)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #01e0fe;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px #01e0fe;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#101818] transition-colors duration-300">
+    <!-- Main Container -->
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col bg-white dark:bg-background-dark group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header / Navbar -->
+            <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-gray-100">
+                <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2 group cursor-pointer">
+                        <div class="bg-primary p-1.5 rounded-sm">
+                            <span class="material-symbols-outlined text-legal-navy text-2xl font-bold">balance</span>
+                        </div>
+                        <h1 class="font-serif text-2xl tracking-tight text-legal-navy">LegalTech</h1>
+                    </div>
+                    <!-- Navigation Links -->
+                    <nav class="hidden md:flex items-center gap-10">
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="index.html">Home</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="about.html">About</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase"
+                            href="practices_area.html">Practice Areas</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="updates.html">Legal
+                            Updates</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="team.html">Team</a>
+                    </nav>
+                    <!-- CTA Button -->
+                    <a href="booking.html"
+                        class="bg-primary hover:bg-primary/90 text-legal-navy px-6 py-2.5 rounded-sm font-bold text-sm tracking-wider uppercase transition-all glow-button">
+                        Book Consultation
+                    </a>
+                </div>
+            </header>
+            <!-- Main Content Area -->
+            <main class="flex-1 max-w-[1280px] mx-auto w-full px-6 py-8">
+                <!-- Featured Article Hero -->
+                <section class="mb-12">
+                    <div class="relative group overflow-hidden rounded-lg bg-background-dark">
+                        <div class="flex flex-col lg:flex-row min-h-[440px]">
+                            <!-- Featured Image -->
+                            <div class="w-full lg:w-1/2 bg-cover bg-center h-64 lg:h-auto"
+                                data-alt="Gavel on legal documents symbolic of new regulations"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCAA8C0lelHIpppL-hXyPuUgCdxkU5CUV1kjEH2uBZilYIQVoKWBPHmfI7hP-XZdAL_8LcKjl1Rbp74PcCje0QCBlQ1HoHge-ZjsF40NL-TaEX2XNYqV50HuTJFk9J44356nbfJBZc-v5BI8o3J9WLDHVXHzPucmMQjtPMGyRf6lYM5Cwju_lPOIqHxICoLgBXSujoonYAMm9LbO_kCxQ2GggMy3jE3dFqWW6ZeksC3mpd2dsZdhI5WrSxN-6Mu9sZ24ImDTGAPzitT");'>
+                            </div>
+                            <!-- Featured Content -->
+                            <div
+                                class="w-full lg:w-1/2 p-8 lg:p-12 flex flex-col justify-center bg-neutral-50 dark:bg-neutral-900">
+                                <span
+                                    class="inline-flex items-center rounded bg-badge-new px-3 py-1 text-xs font-bold text-background-dark mb-4 tracking-wider uppercase">
+                                    New Regulation
+                                </span>
+                                <h1
+                                    class="text-3xl lg:text-4xl font-bold text-background-dark dark:text-white leading-tight mb-4">
+                                    Impact of New Data Privacy Regulations 2024
+                                </h1>
+                                <p class="text-neutral-600 dark:text-neutral-400 text-lg mb-8">
+                                    A comprehensive deep dive into how the upcoming regulatory changes will affect
+                                    mid-sized firms and digital compliance strategies across the European market.
+                                </p>
+                                <div class="flex items-center gap-4 mb-8">
+                                    <div class="size-10 rounded-full bg-neutral-200 dark:bg-neutral-800 bg-cover bg-center"
+                                        data-alt="Author portrait"
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkcmfDpD5eYc7Q-QQOTeI3Uxn2y93pnDfF_JOliMnQ3qpLQIXR6V3A7hGpDjKSUT9klQh0axUVVtTpGzxxmSWJNfpoyqk8HpdhVdt6XKEWnefNwXdp266zGu_P0hCsfKc2BWKwNWCikDbtCyvPAvWwii7vsI06RJpFU4Jz95yxSI0rAgdKOMZaMZfXKc0J0TXU6K7Ec7TLERogD7fglqYnPsMioW6KDKyNNVGgLcwwBrDva5f_dGsNrAU80chdAYfPSSi8tfiUR8x7')">
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-background-dark dark:text-white">Marcus
+                                            Sterling</p>
+                                        <p class="text-xs text-neutral-500">Jan 12, 2024 • 8 min read</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="flex w-fit cursor-pointer items-center justify-center rounded-lg bg-primary h-12 px-8 text-background-dark text-base font-bold transition-transform hover:scale-105">
+                                    Read Featured Article
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Search and Filters Bar -->
+                <section
+                    class="sticky top-0 z-10 py-6 bg-white dark:bg-background-dark border-b border-neutral-100 dark:border-neutral-800 mb-8">
+                    <div class="flex flex-col md:flex-row gap-6 items-center justify-between">
+                        <!-- Search Input -->
+                        <div class="w-full md:max-w-md">
+                            <label class="flex flex-col w-full">
+                                <div class="flex w-full items-stretch rounded-lg h-12">
+                                    <div class="text-neutral-400 flex border-none bg-neutral-100 dark:bg-neutral-800 items-center justify-center pl-4 rounded-l-lg"
+                                        data-icon="search">
+                                        <span class="material-symbols-outlined">search</span>
+                                    </div>
+                                    <input
+                                        class="form-input flex w-full border-none bg-neutral-100 dark:bg-neutral-800 text-background-dark dark:text-white focus:ring-0 h-full placeholder:text-neutral-500 px-4 rounded-r-lg text-base font-normal"
+                                        placeholder="Search legal insights, cases, or news..." value="" />
+                                </div>
+                            </label>
+                        </div>
+                        <!-- Category Chips -->
+                        <div class="flex items-center gap-3 overflow-x-auto w-full md:w-auto pb-2 md:pb-0">
+                            <span class="text-sm font-semibold text-neutral-500 mr-2 whitespace-nowrap">Filter
+                                by:</span>
+                            <button
+                                class="px-5 py-2 rounded-full bg-primary text-background-dark font-bold text-sm whitespace-nowrap">All
+                                Updates</button>
+                            <button
+                                class="px-5 py-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 font-medium text-sm hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors whitespace-nowrap">Regulation</button>
+                            <button
+                                class="px-5 py-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 font-medium text-sm hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors whitespace-nowrap">Case
+                                Study</button>
+                            <button
+                                class="px-5 py-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 font-medium text-sm hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors whitespace-nowrap">Firm
+                                News</button>
+                        </div>
+                    </div>
+                </section>
+                <!-- Article Grid -->
+                <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Article Card 1 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Corporate lawyer signing documents"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXswcZaAW9gd9TaLtbHb5HDFj-rM9WEKLaA_v8nN0ZxG1d73oz2CBhvJH2Oy_RMgz6V_S9z42H61guputBSd7Vhc5zlTbnT2bS1b5ylXNq6UziVPTXLg5yZMk6zJprjtRc-Q7CMXPGxLbmKAfcuewZ8kU-av-gah5JXILQcUwfJmS-J3eTfHjQyyINAZqlVLj-LcwYbIWQbybPo1bsrjnvyYFED6OK4yx5ZYGqZ1Wd9LocZF6TqTd7FrMppvItqAfYBJMjkvbhZ74w" />
+                            <span
+                                class="absolute top-4 left-4 rounded bg-badge-new px-2 py-1 text-[10px] font-bold text-background-dark uppercase">New
+                                Regulation</span>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-primary uppercase">Regulation</span>
+                                <span class="text-xs text-neutral-400">• Jan 15, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">The
+                                2024 Employment Law Handbook: What Employers Need to Know</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">Understanding
+                                the pivotal shifts in labor legislation and remote work compliance requirements for the
+                                new fiscal year.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">By Elena Rossi</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Article <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article Card 2 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Justice scales in a library"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDorpakkfgt5BuPXiqZGDv2Pno2WNfT9hTtMxlbMMw3wp4dCED3hfQoBnCoa5Eol6r2Sqm9eT7bIl0qNMjvHZOO5hXyTo4V1SalTlgsVz3bty6ekHdmewQ9-jjdMog937ab9QE5AKPJ6Dv2fGiU4jfBOfiDaNaxC5ZT_FAZozGIW86r2ZBpZugCgB7UsEoVqhuZuxkIjTDy7m-XwPMGZZ4T5LbY5bF-bDMtDV6csP_vaYSfkyh2KTd6a7P_3_67xewTncCG2F3ugYlC" />
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-neutral-400 uppercase">Case Study</span>
+                                <span class="text-xs text-neutral-400">• Jan 10, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">
+                                Landmark IP Settlement: Tech Giant vs Integrated Systems</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">A detailed
+                                analysis of the patent infringement victory and its implications for future software
+                                architectural copyright cases.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">By David Chen</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Case Study <span
+                                        class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article Card 3 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Modern office building architectural detail"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3VdsBDwLBHieYiXdQKVkc9GuQPse3-0Jj8hmGDC8QWqZZKFrfvORFcCdx6V2sFHjx2LDLuC5bzJ_HCVs3LSHMCRqC_qjYu7kVNeqYLfl0N2wx4vUWBRmScmlYkSToc5La4Upi8_JFLVa8fOhsZeFVP_T8pgAkrixZk7t309gN7wSXTyEz3aUOUjU__qaMQC6nQTc8aYPje0Yg6ahF4JPhjw_mOAWd_xq14Zl7bQ4b8hZzexve3x33jrG7tq8hqI0tXvGleMu-6i1Z" />
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-neutral-400 uppercase">Firm News</span>
+                                <span class="text-xs text-neutral-400">• Jan 08, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">Legal
+                                Insights Firm Announces 2024 Partnership Promotions</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">Celebrating the
+                                elevation of five senior associates to the partnership across our Corporate and
+                                Litigation divisions.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">Press Office</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Full Post <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article Card 4 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="AI neural network illustration on a laptop"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD31IdeOK70-TiUqFktd8GjGIAGK4lhyJLAdlWsBCjj0rskkC-MNO4hsZMNvfAQIJBGJFQQJ6CmIOX9iwF6aOxosjZQHLdDL9um0Di48KO0ivwDWIVun_To8YKMJJe-RpJRTKm7PAUu4NeK9Jy2LBJEQC13BBbZsQLWyh040ghhLp8lIGFEhPnE07E4LhvR4ow72_GTIwIBIjgx4GPKRtpm53GehzDJIu-hxTo58syJtQMAD9YG8xKjGKhmGYnkwunQwP4v-axoR_a" />
+                            <span
+                                class="absolute top-4 left-4 rounded bg-badge-new px-2 py-1 text-[10px] font-bold text-background-dark uppercase">New
+                                Regulation</span>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-primary uppercase">Regulation</span>
+                                <span class="text-xs text-neutral-400">• Jan 05, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">The EU
+                                AI Act: A Roadmap for Compliance</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">Navigating the
+                                complexities of the world's first comprehensive AI framework and what it means for tech
+                                startups.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">By Sarah Jenkins</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Article <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article Card 5 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Modern building reflection in glass"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpE4IVSP1AH4pCg99MKHS3i_GLAlWloxh5ZsCLBdgjg62u4wQx6nib86B7d9JGgpI3c_aXtvN52kqlZ5418xm3hoDg5x1jAPZkOR9y1vkTWAeM87XJ4qySTG28WCUAQl7Qtpmm3gfKfMN_yRtICT4i9jUPUapWb4eIV8V0pv1O0YiCTYr94U0uKZygZOFjLeJKf10o9sgwnZkE6VoCFc-BFoh2HJ5_WAS7bKEueN63sGxFS85CrNo4WdXTSnxUnnc9jauvMJBtrBRT" />
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-neutral-400 uppercase">Case Study</span>
+                                <span class="text-xs text-neutral-400">• Dec 28, 2023</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">
+                                Arbitration vs Litigation: Lessons from the Marine Logistics Dispute</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">Why a
+                                multinational shipping corporation chose arbitration to resolve a $45M contract dispute
+                                and the strategic outcome.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">By James O'Connell</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Case Study <span
+                                        class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article Card 6 -->
+                    <article
+                        class="flex flex-col bg-white dark:bg-neutral-900 rounded-lg overflow-hidden border border-neutral-100 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Skyscrapers looking up at the sky"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9DRRxhPazAoQ7E3P2a4sTEDsWpgUWkZZt5_ovPb08s4k0B_U_Py_w3m3vXaBW4mYZiB3xP_PCCgcbPiiHmYXvCJDEf-_anP-r7-aLfqINGOr4qN89BeTzj_kwm0-WpG2NZw4udH3JyfLTjVgRb3Wuz9lfIs6r0xU8AQGTWQ6SvQD0hQYkEbpHe5VSqFSD2YM99JooBbJl9gv-UB8OjB3A_64lCWhwtJ5qNWg-bOVKpsWEvfIKmVCoAIhDW0jRy84AyZ0j1TP-C3P3" />
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-xs font-bold text-neutral-400 uppercase">Firm News</span>
+                                <span class="text-xs text-neutral-400">• Dec 20, 2023</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-background-dark dark:text-white mb-3 line-clamp-2">Opening
+                                Our New Zurich Office: Expanding European Presence</h3>
+                            <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-6 line-clamp-3">Legal Insights
+                                continues its global expansion with a new strategic hub for International Arbitration
+                                and Finance law.</p>
+                            <div
+                                class="mt-auto pt-4 border-t border-neutral-50 dark:border-neutral-800 flex items-center justify-between">
+                                <span class="text-xs font-medium text-neutral-500">Press Office</span>
+                                <a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline"
+                                    href="#">
+                                    Read Full Post <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <!-- Pagination -->
+                <div class="mt-16 flex justify-center items-center gap-2">
+                    <button
+                        class="size-10 flex items-center justify-center rounded border border-neutral-200 dark:border-neutral-800 text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded bg-primary text-background-dark font-bold">1</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded border border-transparent text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800">2</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded border border-transparent text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800">3</button>
+                    <span class="px-2 text-neutral-400">...</span>
+                    <button
+                        class="size-10 flex items-center justify-center rounded border border-transparent text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800">12</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded border border-neutral-200 dark:border-neutral-800 text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </main>
+            <!-- Footer Section -->
+            <footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 mt-20">
+                <div class="max-w-[1280px] mx-auto px-6 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                        <div class="col-span-1 md:col-span-1">
+                            <div class="flex items-center gap-2 text-[#101818] dark:text-white mb-6">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M24 6L8 34.1455H40L24 6Z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="font-bold text-lg">Legal Insights</h3>
+                            </div>
+                            <p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">
+                                Professional legal council and industry analysis for the modern enterprise. Staying
+                                ahead of the regulatory curve.
+                            </p>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-sm text-background-dark dark:text-white mb-6 uppercase tracking-wider">
+                                Quick Links</h4>
+                            <ul class="space-y-4">
+                                <li><a class="text-sm text-neutral-500 hover:text-primary transition-colors"
+                                        href="#">Our Expertise</a></li>
+                                <li><a class="text-sm text-neutral-500 hover:text-primary transition-colors"
+                                        href="#">Client Portal</a></li>
+                                <li><a class="text-sm text-neutral-500 hover:text-primary transition-colors"
+                                        href="#">Resource Center</a></li>
+                                <li><a class="text-sm text-neutral-500 hover:text-primary transition-colors"
+                                        href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-sm text-background-dark dark:text-white mb-6 uppercase tracking-wider">
+                                Contact Us</h4>
+                            <ul class="space-y-4">
+                                <li class="text-sm text-neutral-500 flex items-center gap-3">
+                                    <span class="material-symbols-outlined text-primary !text-lg">location_on</span>
+                                    1200 Avenue of the Americas, NY
+                                </li>
+                                <li class="text-sm text-neutral-500 flex items-center gap-3">
+                                    <span class="material-symbols-outlined text-primary !text-lg">mail</span>
+                                    contact@legalinsights.com
+                                </li>
+                                <li class="text-sm text-neutral-500 flex items-center gap-3">
+                                    <span class="material-symbols-outlined text-primary !text-lg">call</span>
+                                    +1 (212) 555-0198
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-sm text-background-dark dark:text-white mb-6 uppercase tracking-wider">
+                                Newsletter</h4>
+                            <p class="text-sm text-neutral-500 mb-4">Subscribe for monthly legal briefings.</p>
+                            <div class="flex">
+                                <input
+                                    class="form-input flex-1 bg-white dark:bg-neutral-800 border-neutral-200 dark:border-neutral-700 text-sm rounded-l-lg focus:ring-primary focus:border-primary"
+                                    placeholder="Email address" type="email" />
+                                <button
+                                    class="bg-primary text-background-dark px-4 font-bold rounded-r-lg hover:bg-opacity-90">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-8 border-t border-neutral-200 dark:border-neutral-800 text-center">
+                        <p class="text-xs text-neutral-400">© 2024 Legal Insights Professional Law Corporation. All
+                            rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

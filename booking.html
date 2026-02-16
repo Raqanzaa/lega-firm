@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Book Consultation | LegalTech Corp</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#01e0fe",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2123",
+                        "legal-navy": "#101818",
+                        "legal-gray": "#5e878d",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(1, 224, 254, 0.5)',
+                        'glow-hover': '0 0 25px rgba(1, 224, 254, 0.8)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #01e0fe;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px #01e0fe;
+        }
+
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%235e878d' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+        }
+    </style>
+</head>
+
+<body class="bg-white font-display text-legal-navy antialiased">
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <div class="bg-primary p-1.5 rounded-sm">
+                    <span class="material-symbols-outlined text-legal-navy text-2xl font-bold">balance</span>
+                </div>
+                <h1 class="font-serif text-2xl tracking-tight text-legal-navy">LegalTech</h1>
+            </div>
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="index.html">Home</a>
+                <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="about.html">About</a>
+                <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="practices_area.html">Practice
+                    Areas</a>
+                <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="updates.html">Legal Updates</a>
+                <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="team.html">Team</a>
+            </nav>
+            <!-- CTA Button -->
+            <a href="booking.html"
+                class="bg-primary hover:bg-primary/90 text-legal-navy px-6 py-2.5 rounded-sm font-bold text-sm tracking-wider uppercase transition-all glow-button">
+                Book Consultation
+            </a>
+        </div>
+    </header>
+    <main class="mx-auto max-w-7xl px-6 py-12 lg:px-10 lg:py-20">
+        <!-- Hero Section -->
+        <div class="mb-16 max-w-3xl">
+            <h2 class="font-serif text-5xl font-extrabold leading-tight tracking-tight text-legal-navy lg:text-6xl">
+                Schedule Your <span class="text-primary">Consultation</span>
+            </h2>
+            <p class="mt-6 text-lg leading-relaxed text-legal-slate lg:text-xl">
+                Expert legal guidance tailored for the modern tech landscape. Select your practice area and find a time
+                that works for your schedule.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12">
+            <!-- Booking Form Column -->
+            <div class="lg:col-span-8">
+                <!-- Progress Indicator -->
+                <div class="mb-10 flex items-center justify-between">
+                    <div class="flex flex-1 flex-col border-t-4 border-primary pt-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-primary">Step 01</span>
+                        <span class="mt-1 text-sm font-semibold">Appointment Details</span>
+                    </div>
+                    <div class="mx-4 h-1 w-8 bg-gray-100"></div>
+                    <div class="flex flex-1 flex-col border-t-4 border-gray-100 pt-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-300">Step 02</span>
+                        <span class="mt-1 text-sm font-semibold text-gray-400">Confirmation</span>
+                    </div>
+                </div>
+                <form class="space-y-10">
+                    <!-- Personal Info -->
+                    <section>
+                        <h3 class="font-serif text-2xl font-bold text-legal-navy">1. Personal Information</h3>
+                        <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Full
+                                    Name</label>
+                                <input
+                                    class="w-full border-gray-200 p-4 text-base focus:border-primary focus:ring-1 focus:ring-primary rounded"
+                                    placeholder="John Doe" type="text" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Email
+                                    Address</label>
+                                <input
+                                    class="w-full border-gray-200 p-4 text-base focus:border-primary focus:ring-1 focus:ring-primary rounded"
+                                    placeholder="john@company.com" type="email" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Phone
+                                    Number</label>
+                                <input
+                                    class="w-full border-gray-200 p-4 text-base focus:border-primary focus:ring-1 focus:ring-primary rounded"
+                                    placeholder="+1 (555) 000-0000" type="tel" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Legal
+                                    Area</label>
+                                <select
+                                    class="w-full border-gray-200 p-4 text-base focus:border-primary focus:ring-1 focus:ring-primary rounded">
+                                    <option>Corporate Law</option>
+                                    <option>Intellectual Property</option>
+                                    <option>Litigation</option>
+                                    <option>Tech Compliance</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Calendar & Time -->
+                    <section>
+                        <h3 class="font-serif text-2xl font-bold text-legal-navy">2. Select Date &amp; Time</h3>
+                        <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-2">
+                            <!-- Calendar Component -->
+                            <div class="rounded border border-gray-100 bg-white p-6 shadow-sm">
+                                <div class="mb-4 flex items-center justify-between">
+                                    <span class="text-sm font-bold">October 2023</span>
+                                    <div class="flex gap-2">
+                                        <button
+                                            class="flex h-8 w-8 items-center justify-center rounded hover:bg-gray-100"
+                                            type="button">
+                                            <span class="material-symbols-outlined text-sm">chevron_left</span>
+                                        </button>
+                                        <button
+                                            class="flex h-8 w-8 items-center justify-center rounded hover:bg-gray-100"
+                                            type="button">
+                                            <span class="material-symbols-outlined text-sm">chevron_right</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div
+                                    class="grid grid-cols-7 gap-2 text-center text-[10px] font-bold uppercase tracking-widest text-gray-400">
+                                    <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+                                </div>
+                                <div class="mt-4 grid grid-cols-7 gap-2">
+                                    <!-- Simplified Calendar Grid -->
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">25</button>
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">26</button>
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">27</button>
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">28</button>
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">29</button>
+                                    <button class="h-10 text-sm font-medium text-gray-300" type="button">30</button>
+                                    <button class="h-10 text-sm font-medium" type="button">1</button>
+                                    <button class="h-10 text-sm font-medium" type="button">2</button>
+                                    <button class="h-10 text-sm font-medium" type="button">3</button>
+                                    <button class="h-10 text-sm font-medium" type="button">4</button>
+                                    <button class="h-10 text-sm font-medium" type="button">5</button>
+                                    <button class="h-10 text-sm font-medium" type="button">6</button>
+                                    <button class="h-10 text-sm font-medium" type="button">7</button>
+                                    <button class="h-10 text-sm font-medium" type="button">8</button>
+                                    <button
+                                        class="flex h-10 items-center justify-center rounded bg-primary text-sm font-bold text-legal-navy"
+                                        type="button">12</button>
+                                    <button class="h-10 text-sm font-medium" type="button">13</button>
+                                    <!-- ... other days ... -->
+                                </div>
+                            </div>
+                            <!-- Time Slots -->
+                            <div class="space-y-4">
+                                <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Available
+                                    Slots</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <button
+                                        class="rounded border border-gray-200 py-3 text-sm font-medium hover:border-primary hover:bg-primary/5"
+                                        type="button">09:00 AM</button>
+                                    <button
+                                        class="rounded border border-primary bg-primary/10 py-3 text-sm font-bold text-legal-navy"
+                                        type="button">10:30 AM</button>
+                                    <button
+                                        class="rounded border border-gray-200 py-3 text-sm font-medium hover:border-primary hover:bg-primary/5"
+                                        type="button">01:00 PM</button>
+                                    <button
+                                        class="rounded border border-gray-200 py-3 text-sm font-medium hover:border-primary hover:bg-primary/5"
+                                        type="button">02:30 PM</button>
+                                    <button
+                                        class="rounded border border-gray-200 py-3 text-sm font-medium hover:border-primary hover:bg-primary/5"
+                                        type="button">04:00 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Case Details -->
+                    <section>
+                        <h3 class="font-serif text-2xl font-bold text-legal-navy">3. Case Description</h3>
+                        <div class="mt-6">
+                            <label class="text-xs font-bold uppercase tracking-widest text-legal-slate">Tell us about
+                                your case</label>
+                            <textarea
+                                class="mt-2 w-full border-gray-200 p-4 text-base focus:border-primary focus:ring-1 focus:ring-primary rounded"
+                                placeholder="Briefly describe your legal needs..." rows="4"></textarea>
+                        </div>
+                    </section>
+                    <button
+                        class="w-full bg-primary py-5 text-lg font-black uppercase tracking-widest text-legal-navy rounded hover:brightness-105 transition-all shadow-xl shadow-primary/20">
+                        Confirm Appointment
+                    </button>
+                </form>
+            </div>
+            <!-- Sidebar -->
+            <aside class="lg:col-span-4">
+                <div class="sticky top-32 space-y-8">
+                    <!-- Why Consult Box -->
+                    <div class="rounded-lg bg-legal-navy p-8 text-white">
+                        <h4 class="font-serif text-xl font-bold">Why consult with us?</h4>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">verified</span>
+                                <p class="text-sm text-gray-300">Certified tech-specialized legal experts with 15+ years
+                                    experience.</p>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">lock</span>
+                                <p class="text-sm text-gray-300">Complete confidentiality and secure data handling
+                                    protocols.</p>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">bolt</span>
+                                <p class="text-sm text-gray-300">Efficiency-driven consultation powered by AI legal
+                                    analytics.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Contact Details -->
+                    <div class="rounded-lg border border-gray-100 bg-white p-8 shadow-sm">
+                        <h4 class="font-serif text-xl font-bold text-legal-navy">Direct Contact</h4>
+                        <div class="mt-6 space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="flex h-10 w-10 items-center justify-center bg-primary/20 text-primary rounded-full">
+                                    <span class="material-symbols-outlined">call</span>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-widest text-legal-slate">Phone</p>
+                                    <p class="font-semibold text-legal-navy">+1 (800) LEGAL-TECH</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="flex h-10 w-10 items-center justify-center bg-primary/20 text-primary rounded-full">
+                                    <span class="material-symbols-outlined">location_on</span>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-widest text-legal-slate">Office</p>
+                                    <p class="font-semibold text-legal-navy">500 Silicon Way, Suite 200, San Francisco
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Map/Visual -->
+                    <div class="h-48 overflow-hidden rounded-lg bg-gray-100">
+                        <img class="h-full w-full object-cover"
+                            data-alt="Abstract map of San Francisco showing city layout" data-location="San Francisco"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbdfATxMltu3sbpn_aVuDeDvzWw_x5kYClSaIN9adIwJvtDTE8ODMC1oMvT0deDDfapBpxfZKXgo7BnNy9U_DqOwnmk1y6Lr373KXUIRPWdABRdny9ZdFYSAd8gu19RuwG0j0-umhtuQkWJ_o4159dqToMDC0l_H9Xl4jthyujSEpOj8oR0li_37EnGMtxj3DWoDsspIOeceZ_71a8o6ZbbFDxQkiIk6u0ESUOhGaIn-iXT0TMESC4p_0xVh4Kq4o4pmvwoL76WJrF" />
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-gray-100 bg-white py-16">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+            <div class="grid grid-cols-1 gap-12 lg:grid-cols-4">
+                <div class="col-span-1 lg:col-span-2">
+                    <div class="flex items-center gap-3">
+                        <div class="flex h-8 w-8 items-center justify-center bg-primary rounded">
+                            <span class="material-symbols-outlined text-sm text-legal-navy">gavel</span>
+                        </div>
+                        <h1 class="text-lg font-bold tracking-tight text-legal-navy">LegalTech <span
+                                class="font-light">Corp</span></h1>
+                    </div>
+                    <p class="mt-4 max-w-xs text-sm leading-relaxed text-legal-slate">
+                        Providing future-proof legal solutions for global innovators. Bridging the gap between law and
+                        technology.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-xs font-bold uppercase tracking-widest text-legal-navy">Resources</h5>
+                    <ul class="mt-6 space-y-4">
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Client
+                                Portal</a></li>
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Case
+                                Studies</a></li>
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Legal
+                                Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-xs font-bold uppercase tracking-widest text-legal-navy">Legal</h5>
+                    <ul class="mt-6 space-y-4">
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Terms of
+                                Service</a></li>
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Privacy
+                                Policy</a></li>
+                        <li><a class="text-sm text-legal-slate hover:text-primary transition-colors" href="#">Cookie
+                                Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="mt-16 border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-gray-400">© 2023 LegalTech Corp. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="text-gray-400 hover:text-primary" href="#"><span
+                            class="material-symbols-outlined text-xl">share</span></a>
+                    <a class="text-gray-400 hover:text-primary" href="#"><span
+                            class="material-symbols-outlined text-xl">public</span></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

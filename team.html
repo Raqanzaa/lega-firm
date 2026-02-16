@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Team - TechFirm</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#01e0fe",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2123",
+                        "legal-navy": "#101818",
+                        "legal-gray": "#5e878d",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(1, 224, 254, 0.5)',
+                        'glow-hover': '0 0 25px rgba(1, 224, 254, 0.8)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #01e0fe;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px #01e0fe;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#101818] dark:text-white transition-colors duration-200">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header / Navbar -->
+            <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-gray-100">
+                <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2 group cursor-pointer">
+                        <div class="bg-primary p-1.5 rounded-sm">
+                            <span class="material-symbols-outlined text-legal-navy text-2xl font-bold">balance</span>
+                        </div>
+                        <h1 class="font-serif text-2xl tracking-tight text-legal-navy">LegalTech</h1>
+                    </div>
+                    <!-- Navigation Links -->
+                    <nav class="hidden md:flex items-center gap-10">
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="index.html">Home</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="about.html">About</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase"
+                            href="practices_area.html">Practice Areas</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="updates.html">Legal
+                            Updates</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="team.html">Team</a>
+                    </nav>
+                    <!-- CTA Button -->
+                    <a href="booking.html"
+                        class="bg-primary hover:bg-primary/90 text-legal-navy px-6 py-2.5 rounded-sm font-bold text-sm tracking-wider uppercase transition-all glow-button">
+                        Book Consultation
+                    </a>
+                </div>
+            </header>
+            <main class="flex-1 px-4 md:px-20 lg:px-40 py-12">
+                <!-- Hero Title -->
+                <div class="flex flex-wrap justify-between items-end gap-6 mb-12">
+                    <div class="flex min-w-72 flex-col gap-3">
+                        <h1 class="text-[#101818] dark:text-white text-5xl font-black leading-tight tracking-tight">Our
+                            <span class="text-primary">Team</span></h1>
+                        <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl font-normal leading-relaxed">
+                            Meet the collective expertise driving our high-tech solutions. From venture capital pioneers
+                            to cloud architects, our team is built on excellence and innovation.
+                        </p>
+                    </div>
+                    <button
+                        class="flex min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded border border-primary/40 h-11 px-6 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-wide hover:bg-primary/20 transition-all">
+                        <span>Join Our Talent Pool</span>
+                    </button>
+                </div>
+                <!-- Filter Tabs -->
+                <div
+                    class="mb-10 sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md pt-2">
+                    <div class="flex border-b border-primary/10 gap-2 md:gap-8 overflow-x-auto no-scrollbar">
+                        <a class="flex flex-col items-center justify-center border-b-[2px] border-b-primary text-primary pb-3 pt-4 px-2"
+                            href="#">
+                            <p
+                                class="text-sm font-bold leading-normal tracking-wide whitespace-nowrap uppercase text-[11px]">
+                                All Members</p>
+                        </a>
+                        <a class="flex flex-col items-center justify-center border-b-[2px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary transition-colors pb-3 pt-4 px-2"
+                            href="#">
+                            <p
+                                class="text-sm font-bold leading-normal tracking-wide whitespace-nowrap uppercase text-[11px]">
+                                Partners</p>
+                        </a>
+                        <a class="flex flex-col items-center justify-center border-b-[2px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary transition-colors pb-3 pt-4 px-2"
+                            href="#">
+                            <p
+                                class="text-sm font-bold leading-normal tracking-wide whitespace-nowrap uppercase text-[11px]">
+                                Associates</p>
+                        </a>
+                        <a class="flex flex-col items-center justify-center border-b-[2px] border-b-transparent text-gray-500 dark:text-gray-400 hover:text-primary transition-colors pb-3 pt-4 px-2"
+                            href="#">
+                            <p
+                                class="text-sm font-bold leading-normal tracking-wide whitespace-nowrap uppercase text-[11px]">
+                                Tech Advisors</p>
+                        </a>
+                    </div>
+                </div>
+                <!-- Team Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <!-- Profile Card 1 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Alex Rivera"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCePKPCItHAKbQjDaFdTP-sZTqIxq_ucCn89Kf2PQxMbC-AnxwsPlYmTqmbq306mmv2k8tlnIikk3Jwp0qoincXSpCGNQy6puW_8ougZr2DYQXCG2hU_Uyyyt70tKMX-U0AWFisQCPJSHpXtGdlg8G__Cbw6PUvUANVggMW81KFHlloMg_81ICoWcKENLkL-wJ1XJgKPd_j8D-5lH8OVFiqp-AqCjltxy-O1oRZ02FJPJPt9LsEuBafBWzJx6D-IURmNFyrRPVL4SlQ");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Alex Rivera
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">
+                                    Managing Partner</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">Expert
+                                in venture capital and strategic growth with 15+ years in Silicon Valley ecosystems.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 2 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Sarah Chen"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQ-Wsh0jMvD_XpGHmh2PyQBIeXONfrqIOLNwfZppbBcLOOHy97dgFYtSfh9EoE2gUgB2kXzLAFo5RoQD6pQTY4DJ0fJNEU2sZYffasrLcUqtptc5nK54xhbZR5-zeFYOfxBLdAGgAGr3MuodCM4FJSF2wC7-VqzDOgn7IuCzh62si3TA65O_dfKrHhdboI1NTtNloxeDEmFx0hIUUGcvNmbmIDfV6ic44mN_tDJLg7mlOen7arhCqalCmeJdsv4eLVtKlWyXxYmoy6");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Sarah Chen
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">Senior
+                                    Associate</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">
+                                Specializes in intellectual property and tech law, guiding startups through complex
+                                regulations.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 3 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Marcus Thorne"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1W_RI8VfwQ-lfIPgfcthpVCV30-A5vwEGX2xfm1LhfP6jFocJRkFJq4OgbYAiPjx1gJjaFOyu3OECKUQ2Z5r0yYfC5RitcUjyVYR5edOCqdqDAJFksD_3j4rq_2rDsTJT0HKvIZoX-1wxROSNKoEuIk3afKSUhko9G0LGLgbS0J1jaREQ-96Vd02ZUvEEkC_htZodbb_IuyNvaliLLo6wwIVRitxr3nEalE7_b4Km9JNYKPl5X3zoOck_zbmPWKEmgiuqjg-KXBAt");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Marcus Thorne
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">Tech
+                                    Advisor</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">Pioneer
+                                in distributed systems and cloud architecture with several patents in low-latency
+                                processing.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 4 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Elena Vance"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCv7XqqQtIQY2RnoznN-dpt6PfNvYxzfX42FPtNmWkbFoiyv9AxQx681VFIb4KnKcroCLn2XHlSA8P8kqJCH3LwvTMz91XgLhRqxkDYUWzeo7R7uGpF-94AovjQBLcyFVBGPTxjfWVTZGryeAOL39EaeJEJddPr9njmskcMNdrlxka-yJPPrYRfziSO_lW-JC4jOEKN4v7REy8M41hKUYakedXKSygFpGZDO9dQst-3mS0bG-WN3h8d5B4pAuvhpLu7f4sbjzkOOB-O");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Elena Vance
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">
+                                    Partner</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">Driving
+                                innovation through ethical AI implementation and scalable machine learning frameworks.
+                            </p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 5 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of David Park"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBair7DAf3FKT9Hdmx-aFY7Nf9Fszg1BaykUNHBWZokxWheyon8SvRoW3HX4Q3nQSmfK1ONoUMw2RGJnLroRqraVWDRa-ftbHP1bAe0binBQHKMh3tXkwaT9SJ0VWV9Au171-c31Tvq1u394EYI-atgUAij6Ee6erNwm_bbyRY1gTHlNOpghPkT2cZScfjy3WWFlJK4pQG4v-D2T2pK48_b5PpVOecG2AaXQ0mXWTbdm6KXB1qdvKCoCG324mk3KScEGBz-o690be1f");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">David Park
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">
+                                    Associate</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">Focused
+                                on emerging markets and fintech solutions, specializing in cross-border payment systems.
+                            </p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 6 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Julianna Smit"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyO1luLJ6ahNNnhFFQuLqLdu8Ml3YDzSbw7Zg-RTC-KORWS6NqmI8nG4Cak_tS0M4ufB-IZ4Cy7HKN59sdDPPzavLoED-ucGCZXKWSaRFbnqHE_XWdgC3f04lahla48IOrMLibWc8pdiIhkzIxU93YcUJI2rDZUV8wmezlRmEo5Ty4XLrPJ6yM-sdqVRMD3f9_C74eGqWALz5G3YzGcGDoFSRrWJXLG44J0NEBpdCETRwtm6G_nvY_91B49710xNKU7_p_-M46O1DL");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Julianna Smit
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">Lead
+                                    Tech Advisor</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">
+                                Specialist in cybersecurity and network integrity, former lead security researcher for
+                                global infra.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 7 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Robert Vance"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4P_Jlw_SmetR39sA5rA3LbkvHLd0X5QQW41shB-2V4eGoh8e0tBL9MzYvKv8pMT_zXIqQKU883RKKJadMBZvzteLCekWkXHZHoAZo5TPNj9Sw0b3jNSx9yG074qvhzK5Cn-jM29RFS398EmVcIyS6B6ULlo4ixBDGv7zn5lqBOQLlYOu_shXFDObfVvmCkxLtqsXBCmSWpOuEcz3PSItyLOPRkG_IOldbO4nvaVhDaoY_QAcPAiSJLo5X9F4OfPGoBBz2bcuG5XP5");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Robert Vance
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">Tech
+                                    Advisor</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">
+                                Specialist in quantum computing algorithms and theoretical hardware limitations.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Profile Card 8 -->
+                    <div
+                        class="group flex flex-col gap-0 bg-white dark:bg-background-dark border border-primary/10 hover:border-primary transition-all duration-300 rounded overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            data-alt="Professional portrait of Maya Thorne"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC5Tn7voMhyC2y0SnpI5GGbu0NIRbXdW5QyrSw6wIYv4QGCOxEpGs7jYLV9jj-AU6AVMy7v_60jQlyZoOq0N8UClhSiQfTreYjSvB2tOt11CQbBoMGCj-RkCqLTMP381H2lEoxto71PaNEQc9ummokjY70zCoUzl36Bqa6CCS3MbOlGTb7N8aSk2JZuHyXi8fJ3V1jlg-57xovGH9qdL4SyVNRizeuKtGc-iwWXGT5IGw5CpBFzsHvrk4oMXpGn-Kmloo1yrwq0mvwB");'>
+                        </div>
+                        <div class="p-5 flex flex-col h-full bg-white dark:bg-[#152a2d]">
+                            <div class="mb-3">
+                                <h3 class="text-[#101818] dark:text-white text-lg font-bold leading-tight">Maya Thorne
+                                </h3>
+                                <p class="text-primary text-[11px] font-extrabold tracking-widest uppercase mt-1">
+                                    Associate</p>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-relaxed mb-6">
+                                Advancing operational excellence through streamlined data visualization and reporting
+                                tools.</p>
+                            <div class="mt-auto flex gap-3 pt-4 border-t border-primary/5">
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">link</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">share</span></a>
+                                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                                        class="material-symbols-outlined">mail</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Social Connect Section -->
+                <div class="mt-24 py-12 border-t border-primary/10">
+                    <div class="flex flex-col items-center justify-center text-center gap-8">
+                        <h2 class="text-2xl font-bold dark:text-white tracking-tight">Follow Our Journey</h2>
+                        <div class="flex flex-wrap justify-center gap-4">
+                            <div class="flex flex-col items-center gap-2 group cursor-pointer w-24">
+                                <div class="rounded-full bg-primary/10 group-hover:bg-primary transition-colors p-4">
+                                    <div class="text-primary group-hover:text-background-dark">
+                                        <span class="material-symbols-outlined">public</span>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-[#101818] dark:text-white text-[11px] font-bold uppercase tracking-widest mt-1">
+                                    LinkedIn</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2 group cursor-pointer w-24">
+                                <div class="rounded-full bg-primary/10 group-hover:bg-primary transition-colors p-4">
+                                    <div class="text-primary group-hover:text-background-dark">
+                                        <span class="material-symbols-outlined">alternate_email</span>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-[#101818] dark:text-white text-[11px] font-bold uppercase tracking-widest mt-1">
+                                    Twitter/X</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2 group cursor-pointer w-24">
+                                <div class="rounded-full bg-primary/10 group-hover:bg-primary transition-colors p-4">
+                                    <div class="text-primary group-hover:text-background-dark">
+                                        <span class="material-symbols-outlined">language</span>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-[#101818] dark:text-white text-[11px] font-bold uppercase tracking-widest mt-1">
+                                    Blog</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2 group cursor-pointer w-24">
+                                <div class="rounded-full bg-primary/10 group-hover:bg-primary transition-colors p-4">
+                                    <div class="text-primary group-hover:text-background-dark">
+                                        <span class="material-symbols-outlined">podcasts</span>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-[#101818] dark:text-white text-[11px] font-bold uppercase tracking-widest mt-1">
+                                    Podcast</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <!-- Footer -->
+            <footer class="bg-white dark:bg-background-dark border-t border-primary/10 px-4 md:px-20 py-10 mt-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-3">
+                        <div class="size-6 text-primary">
+                            <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.1288 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="text-sm font-bold dark:text-white">TechFirm © 2024</span>
+                    </div>
+                    <div class="flex gap-8 text-xs font-medium text-gray-500 uppercase tracking-widest">
+                        <a class="hover:text-primary transition-colors" href="#">Privacy</a>
+                        <a class="hover:text-primary transition-colors" href="#">Terms</a>
+                        <a class="hover:text-primary transition-colors" href="#">Careers</a>
+                        <a class="hover:text-primary transition-colors" href="#">Compliance</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

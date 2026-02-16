@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us | LegalTech Firm</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#01e0fe",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2123",
+                        "legal-navy": "#101818",
+                        "legal-gray": "#5e878d",
+                        "neutral-slate": "#101818",
+                        "neutral-gray": "#5e878d",
+                        "neutral-border": "#dae5e7",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(1, 224, 254, 0.5)',
+                        'glow-hover': '0 0 25px rgba(1, 224, 254, 0.8)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #01e0fe;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px #01e0fe;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-neutral-slate font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header / Navbar -->
+            <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-gray-100">
+                <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2 group cursor-pointer">
+                        <div class="bg-primary p-1.5 rounded-sm">
+                            <span class="material-symbols-outlined text-legal-navy text-2xl font-bold">balance</span>
+                        </div>
+                        <h1 class="font-serif text-2xl tracking-tight text-legal-navy">LegalTech</h1>
+                    </div>
+                    <!-- Navigation Links -->
+                    <nav class="hidden md:flex items-center gap-10">
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="index.html">Home</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="about.html">About</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase"
+                            href="practices_area.html">Practice Areas</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="updates.html">Legal
+                            Updates</a>
+                        <a class="nav-link text-sm font-semibold tracking-wide uppercase" href="team.html">Team</a>
+                    </nav>
+                    <!-- CTA Button -->
+                    <a href="booking.html"
+                        class="bg-primary hover:bg-primary/90 text-legal-navy px-6 py-2.5 rounded-sm font-bold text-sm tracking-wider uppercase transition-all glow-button">
+                        Book Consultation
+                    </a>    
+                </div>
+            </header>
+            <main class="flex flex-col items-center">
+                <!-- Hero Section: Mission Statement -->
+                <section class="w-full max-w-[1200px] px-10 py-20 flex flex-col items-center text-center">
+                    <div
+                        class="inline-block px-3 py-1 mb-6 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest">
+                        Our Mission
+                    </div>
+                    <h1
+                        class="text-neutral-slate text-4xl md:text-6xl font-black leading-tight tracking-tight max-w-4xl mb-8">
+                        Bridging the gap between legacy jurisprudence and <span
+                            class="text-primary underline decoration-2 underline-offset-8">future-proof</span>
+                        technology.
+                    </h1>
+                    <div class="w-24 h-1 bg-primary mb-8"></div>
+                    <p class="text-neutral-gray text-lg md:text-xl font-normal leading-relaxed max-w-2xl">
+                        We empower the global legal industry through high-end AI-driven efficiency, absolute security,
+                        and universal accessibility.
+                    </p>
+                </section>
+                <!-- Firm History: Vertical Timeline -->
+                <section class="w-full bg-white border-y border-neutral-border py-24 flex flex-col items-center">
+                    <div class="w-full max-w-[960px] px-10">
+                        <div class="flex flex-col gap-2 mb-16">
+                            <h2 class="text-neutral-slate text-3xl font-extrabold tracking-tight">Firm History</h2>
+                            <p class="text-neutral-gray">A decade of pioneering legal intelligence.</p>
+                        </div>
+                        <div class="relative border-l-2 border-neutral-border ml-4 space-y-12">
+                            <!-- Timeline Item 1 -->
+                            <div class="relative pl-10">
+                                <div
+                                    class="absolute -left-[9px] top-1 size-4 rounded-full bg-primary ring-4 ring-primary/20">
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-primary font-bold text-sm tracking-tighter">2015</span>
+                                    <h3 class="text-neutral-slate text-xl font-bold">The Vision: Firm Founded</h3>
+                                    <p class="text-neutral-gray text-base leading-relaxed mt-2 max-w-2xl">
+                                        Founded in Silicon Valley by a team of human rights lawyers and MIT data
+                                        scientists, LegalTech Firm set out to eliminate the administrative bottlenecks
+                                        of the judicial system.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Timeline Item 2 -->
+                            <div class="relative pl-10">
+                                <div
+                                    class="absolute -left-[9px] top-1 size-4 rounded-full bg-primary ring-4 ring-primary/20">
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-primary font-bold text-sm tracking-tighter">2018</span>
+                                    <h3 class="text-neutral-slate text-xl font-bold">AI-Legal Suite v1.0 Launch</h3>
+                                    <p class="text-neutral-gray text-base leading-relaxed mt-2 max-w-2xl">
+                                        The first commercially viable AI contract reviewer was released, reducing
+                                        document processing time by 85% for early adopters in the Fortune 500.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Timeline Item 3 -->
+                            <div class="relative pl-10">
+                                <div
+                                    class="absolute -left-[9px] top-1 size-4 rounded-full bg-primary ring-4 ring-primary/20">
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-primary font-bold text-sm tracking-tighter">2021</span>
+                                    <h3 class="text-neutral-slate text-xl font-bold">Global Market Expansion</h3>
+                                    <p class="text-neutral-gray text-base leading-relaxed mt-2 max-w-2xl">
+                                        Opening offices in London and Singapore, we localized our AI models for multiple
+                                        jurisdictions and international arbitration standards.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Timeline Item 4 -->
+                            <div class="relative pl-10">
+                                <div
+                                    class="absolute -left-[9px] top-1 size-4 rounded-full bg-primary ring-4 ring-primary/20">
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-primary font-bold text-sm tracking-tighter">2024</span>
+                                    <h3 class="text-neutral-slate text-xl font-bold">Market Leadership</h3>
+                                    <p class="text-neutral-gray text-base leading-relaxed mt-2 max-w-2xl">
+                                        Now serving 40% of the Global 100 law firms, LegalTech Firm stands as the gold
+                                        standard for secure, ethical artificial intelligence in law.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Core Values Grid -->
+                <section class="w-full max-w-[1200px] px-10 py-24">
+                    <div class="text-center mb-16">
+                        <h2 class="text-neutral-slate text-3xl font-extrabold tracking-tight mb-4">Core Values</h2>
+                        <p class="text-neutral-gray max-w-xl mx-auto">Our principles are hard-coded into every algorithm
+                            we build and every relationship we nurture.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Value 1 -->
+                        <div
+                            class="group p-8 bg-white border border-neutral-border rounded hover:border-primary transition-all duration-300">
+                            <div
+                                class="size-12 rounded bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[28px]">gavel</span>
+                            </div>
+                            <h4 class="text-neutral-slate text-lg font-bold mb-3">Integrity</h4>
+                            <p class="text-neutral-gray text-sm leading-relaxed">
+                                Transparent algorithms and ethical AI implementation that respect the sanctity of legal
+                                ethics.
+                            </p>
+                        </div>
+                        <!-- Value 2 -->
+                        <div
+                            class="group p-8 bg-white border border-neutral-border rounded hover:border-primary transition-all duration-300">
+                            <div
+                                class="size-12 rounded bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[28px]">rocket_launch</span>
+                            </div>
+                            <h4 class="text-neutral-slate text-lg font-bold mb-3">Innovation</h4>
+                            <p class="text-neutral-gray text-sm leading-relaxed">
+                                Relentless pursuit of legal efficiency through cutting-edge large language models and
+                                automation.
+                            </p>
+                        </div>
+                        <!-- Value 3 -->
+                        <div
+                            class="group p-8 bg-white border border-neutral-border rounded hover:border-primary transition-all duration-300">
+                            <div
+                                class="size-12 rounded bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[28px]">target</span>
+                            </div>
+                            <h4 class="text-neutral-slate text-lg font-bold mb-3">Precision</h4>
+                            <p class="text-neutral-gray text-sm leading-relaxed">
+                                Accuracy-first data processing where zero-error margins are the standard for every case.
+                            </p>
+                        </div>
+                        <!-- Value 4 -->
+                        <div
+                            class="group p-8 bg-white border border-neutral-border rounded hover:border-primary transition-all duration-300">
+                            <div
+                                class="size-12 rounded bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[28px]">encrypted</span>
+                            </div>
+                            <h4 class="text-neutral-slate text-lg font-bold mb-3">Security</h4>
+                            <p class="text-neutral-gray text-sm leading-relaxed">
+                                Military-grade encryption for legal data, ensuring client privilege is never compromised
+                                in the cloud.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <!-- Leadership CTA Section -->
+                <section class="w-full bg-neutral-slate text-white py-20 px-10 text-center relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-10 pointer-events-none"
+                        style="background-image: radial-gradient(circle at 20% 50%, #01e0fe 0%, transparent 50%);">
+                    </div>
+                    <div class="max-w-3xl mx-auto relative z-10">
+                        <h2 class="text-3xl font-bold mb-6">Ready to redefine your legal practice?</h2>
+                        <p class="text-neutral-gray mb-10 text-lg">Join hundreds of firms that have already transitioned
+                            to the future of law.</p>
+                        <div class="flex flex-wrap justify-center gap-4">
+                            <button
+                                class="bg-primary text-neutral-slate px-8 py-3 font-bold rounded hover:brightness-110 transition-all">
+                                View Our Solutions
+                            </button>
+                            <button
+                                class="bg-transparent border border-white/20 text-white px-8 py-3 font-bold rounded hover:bg-white/10 transition-all">
+                                Contact Sales
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <!-- Footer -->
+            <footer class="bg-white border-t border-neutral-border px-10 py-12">
+                <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+                    <div class="col-span-1 md:col-span-1">
+                        <div class="flex items-center gap-3 text-neutral-slate mb-6">
+                            <div class="size-5 text-primary">
+                                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-lg font-bold">LegalTech Firm</h3>
+                        </div>
+                        <p class="text-neutral-gray text-sm leading-relaxed">
+                            Pioneering the intersection of artificial intelligence and global jurisprudence since 2015.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="text-neutral-slate font-bold text-sm uppercase tracking-widest mb-6">Solutions</h4>
+                        <ul class="space-y-4 text-sm text-neutral-gray">
+                            <li><a class="hover:text-primary transition-colors" href="#">AI Contract Review</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Predictive Analytics</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Automated Discovery</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Legal Research AI</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-neutral-slate font-bold text-sm uppercase tracking-widest mb-6">Company</h4>
+                        <ul class="space-y-4 text-sm text-neutral-gray">
+                            <li><a class="hover:text-primary transition-colors text-primary" href="#">About Us</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Ethics &amp; AI</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Press</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-neutral-slate font-bold text-sm uppercase tracking-widest mb-6">Newsletter</h4>
+                        <p class="text-neutral-gray text-sm mb-4">The latest in legal technology, delivered weekly.</p>
+                        <div class="flex">
+                            <input
+                                class="bg-[#f0f4f5] border-none rounded-l text-sm w-full focus:ring-1 focus:ring-primary"
+                                placeholder="Email address" type="email" />
+                            <button class="bg-primary px-4 rounded-r flex items-center justify-center">
+                                <span class="material-symbols-outlined text-neutral-slate">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-neutral-border flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-neutral-gray text-xs">© 2024 LegalTech Firm. All rights reserved.</p>
+                    <div class="flex gap-6 text-xs text-neutral-gray">
+                        <a class="hover:text-primary" href="#">Privacy Policy</a>
+                        <a class="hover:text-primary" href="#">Terms of Service</a>
+                        <a class="hover:text-primary" href="#">Security</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>
